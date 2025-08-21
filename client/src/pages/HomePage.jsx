@@ -2,6 +2,7 @@
 import React from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
+import { useNavigate } from "react-router-dom";
 
 
 
@@ -13,30 +14,40 @@ const products = [
 ];
 
 export default function HomePage() {
+  const navigate = useNavigate();
+
+  const handleClick = () => {
+    navigate('/shop');
+  }
+
   return (
     <div className="bg-neutral-900 text-gray-100 min-h-screen flex flex-col w-screen">
       {/* Navbar */}
       <Navbar />
-
       {/* Hero Section */}
-      <section className="flex flex-col md:flex-row items-center justify-between px-8 py-20">
-        <div className="md:w-1/2">
+      <section className="flex flex-col md:flex-row items-center justify-center px-8 py-20 hero">
+        {/* Hero Background Video */}
+        <video autoPlay muted loop playsInline class="hero-video">
+          <source src="../src/assets/heroVideo2.mp4" type="video/mp4"/>
+          Your browser does not support HTML5 video.
+        </video>
+        <div className="md:w-1/2 flex flex-col items-center justify-center hero-content">
           <h2 className="text-5xl md:text-6xl font-extrabold leading-tight text-white">
             Drive Imagination <br /> Collect Timeless Classics
           </h2>
-          <p className="mt-6 text-lg text-gray-400 max-w-md">
+          <p className="mt-20 text-lg text-gray-100 max-w-md">
             Discover our premium selection of toy cars – crafted with detail, 
             passion, and style to ignite every collector’s dream.
           </p>
-          <button className="mt-8 px-6 py-3 bg-indigo-600 hover:bg-indigo-500 rounded-lg text-base font-medium">
+          <button onClick={handleClick} className="mt-8 px-6 py-3 bg-indigo-600 hover:bg-indigo-500 rounded-lg text-base font-medium">
             Shop Now
           </button>
         </div>
-        <img
+        {/* <img
           src="/images/hero-car.png"
           alt="Hero Car"
           className="md:w-1/2 w-full mt-10 md:mt-0"
-        />
+        /> */}
       </section>
 
       {/* Featured Products */}
