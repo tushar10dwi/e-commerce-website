@@ -7,14 +7,14 @@ const routes = [
         path:"/",
         element: <App />,
     },
-    {
-        path:"/shop",
-        element: <ShoppingPage />,
-    },
-    {
-        path:"/cart",
-        element: <CartPage />
-    }
+    // {
+    //     path:"/shop",
+    //     element: <ShoppingPage />,
+    // },
+    // {
+    //     path:"/cart",
+    //     element: <CartPage />
+    // }
 ];
 
 export default routes;
