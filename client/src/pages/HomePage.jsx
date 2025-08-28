@@ -3,7 +3,7 @@ import React, { useEffect, useState } from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import { useNavigate } from "react-router-dom";
-import featuredCarDetails from "../database/featuredCars";
+import { featuredCarDetails } from "../database/featuredCars";
 
 export default function HomePage() {
   const [products,setProducts] = useState([]);
@@ -34,7 +34,7 @@ export default function HomePage() {
         </video>
         <div className="md:w-1/2 flex flex-col items-center justify-center hero-content">
           <h2 className="text-5xl md:text-6xl font-extrabold leading-tight text-white">
-            Drive Imagination <br /> Collect Timeless Classics
+            Collect Timeless Classics
           </h2>
           <p className="mt-20 text-lg text-gray-400 max-w-md">
             Discover our premium selection of toy cars – crafted with detail, 
